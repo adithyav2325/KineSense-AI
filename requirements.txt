@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+numpy
+pandas
+scipy
+plotly
+opencv-python-headless
+mediapipe
+ultralytics
+torch
+torchvision
+fpdf2
