@@ -10,3 +10,5 @@ ultralytics
 torch
 torchvision
 fpdf2
+
+reportlab
